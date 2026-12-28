@@ -1,9 +1,9 @@
 {
-  "id": "./",
+  "id": "/rework/customer/",
   "name": "다시, 출근.",
   "short_name": "다시, 출근.",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/rework/customer/",
+  "scope": "/rework/customer/",
   "display": "standalone",
   "background_color": "#f8f7f3",
   "theme_color": "#203448",

@@ -1,9 +1,9 @@
 {
-  "id": "./",
+  "id": "/rework/admin/",
   "name": "다시, 출근. ADMIN",
   "short_name": "출근 ADMIN",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/rework/admin/",
+  "scope": "/rework/admin/",
   "display": "standalone",
   "background_color": "#f8f7f3",
   "theme_color": "#203448",

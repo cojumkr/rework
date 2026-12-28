@@ -30,5 +30,5 @@ button.addEventListener('click', async () => {
   } else if (/iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) alert('Safari 공유 버튼 → 홈 화면에 추가를 선택하세요.');
   else alert('설치 팝업이 아직 준비되지 않았거나 이미 설치되어 있을 수 있습니다. 잠시 후 다시 시도하거나 Chrome/Edge 메뉴에서 앱 설치 또는 홈 화면에 추가를 선택하세요.');
 });
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn);
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js', {scope:'./'}).catch(console.warn);
 })();
