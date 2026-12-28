@@ -1,0 +1,1 @@
+window.REWORK_CONFIG={url:"https://tcqvakjmiehmxmjybfmg.supabase.co",anonKey:"sb_publishable_ygWPJ3HplRhgoVDeSC0Czw_mTJmH9Dm"};
